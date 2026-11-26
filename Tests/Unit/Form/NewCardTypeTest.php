@@ -8,6 +8,7 @@ use MauticPlugin\AivieTrelloBundle\Form\NewCardType;
 use MauticPlugin\AivieTrelloBundle\Openapi\lib\Model\NewCard;
 use MauticPlugin\AivieTrelloBundle\Openapi\lib\Model\TrelloList;
 use MauticPlugin\AivieTrelloBundle\Service\TrelloApiService;
+use PHPUnit\Framework\Attributes\DataProvider;
 use Psr\Log\NullLogger;
 use Symfony\Component\Form\PreloadedExtension;
 use Symfony\Component\Form\Test\TypeTestCase;
@@ -24,9 +25,7 @@ class NewCardTypeTest extends TypeTestCase
         return [new PreloadedExtension([new NewCardType($apiService, new NullLogger())], [])];
     }
 
-    /**
-     * @dataProvider dueDateProvider
-     */
+    #[DataProvider('dueDateProvider')]
     public function testSubmitDueDate(string $submittedDue, ?string $expectedDue): void
     {
         $card = new NewCard([
