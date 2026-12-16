@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [7.0.29](https://github.com/aiviemarketing/plugin-trello/compare/v7.0.28...v7.0.29) (2026-12-16)
+
+
+### Security
+
+* **repo:** use the latest matching Node.js in CI ([f9f2289](https://github.com/aiviemarketing/plugin-trello/commit/f9f22897b8b08f6c015dbdffb0820c18616d396c))
+
 ### [7.0.28](https://github.com/aiviemarketing/plugin-trello/compare/v7.0.27...v7.0.28) (2026-11-09)
 
 
